@@ -36,11 +36,6 @@ def test_home_endpoint():
         "version": "1.0.0"
     }
 
-# Intentional failure for CI/CD testing
-def test_simulated_failure():
-    assert 1 == 2, "Simulated failure to verify CI protection"
-
-
 def test_home_endpoint():
     response = client.get("/")
 
